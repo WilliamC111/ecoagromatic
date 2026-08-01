@@ -210,13 +210,17 @@
 
     .hero-overlay h1{
 
-        font-size:1.7rem;
+        font-size:1.8rem;
+
+        max-width:90%;
 
     }
 
     .hero-overlay p{
 
-        font-size:.95rem;
+        font-size:1rem;
+
+        max-width:90%;
 
     }
 
